@@ -14,6 +14,9 @@ academy owner can open it, try it, and decide later whether to adopt the new loo
 production site. Nothing here is connected to the production site, its Firebase project, or
 its deployment pipeline.
 
+The repository is public because GitHub Pages on a free GitHub account only publishes from a
+public repository.
+
 ## Scope
 
 - Static front-end only: plain HTML, CSS and a small inline script. No backend, no Firebase,
@@ -23,8 +26,8 @@ its deployment pipeline.
   staff login and registration, hand-hygiene and bundle tools, trainee dashboard, certificate
   verification) so the preview can be clicked through end to end.
 - Text content is taken from the live academy homepage.
-- `assets/logo.jpg` and `assets/hospital.jpg` are the academy's own images, copied from the
-  production site's `assets/` folder.
+- Images: the academy's own `logo.jpg` and `hospital.jpg` are loaded from their canonical
+  public URLs on https://sgh-academy.web.app/assets/ rather than copied into this repository.
 
 ## Design
 
@@ -40,8 +43,6 @@ its deployment pipeline.
 
 ```
 index.html          the whole page (styles and the theme/menu script are inline)
-assets/logo.jpg     hospital logo
-assets/hospital.jpg hospital building photo (hero, low opacity)
 ```
 
 ## Running it locally
